@@ -11,7 +11,7 @@ I build production GenAI systems at [o9 Solutions](https://o9solutions.com): too
 | [**Skyline Patch**](https://github.com/nitinnat/skyline-patch) | A cozy 3D garden game where the quests are your real plants, driven by the real forecast. React, three.js, FastAPI, PostgreSQL. |
 | [**Custom Jev UI**](https://github.com/nitinnat/custom-jev-ui) | Point it at an OpenAPI spec, ask for what you need, and get a working dashboard, form or explorer, assembled and validated at runtime. |
 | [**JFO**](https://github.com/nitinnat/jev-file-organizer) | A preview-first, confidence-gated, undoable file organizer for the command line that reads document content, not just filenames. |
-| [**gmail-parser**](https://github.com/nitinnat/gmail_parser) | Semantic and hybrid search over a Gmail inbox, with a local dashboard for analytics, subscriptions, spending and inbox rules. |
+| [**EmailCollie**](https://github.com/nitinnat/emailcollie) | Herd your inbox: semantic search over Gmail, with a local dashboard for triage, analytics, subscriptions, spending and inbox rules. |
 | [**One-Stop RAG**](https://github.com/nitinnat/one-stop-rag) | A dockerized FastAPI and React platform for document chat, with pluggable LLMs, vector stores and feature flags. |
 
 #### Research
